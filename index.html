@@ -1017,6 +1017,15 @@ function renderKO(inp, r, isExample){
   });
   html += '</ol></div>';
 
+  /* 요약 복사·저장 */
+  html += '<div class="card"><h2>요약 저장</h2>' +
+    '<p class="sub">지금 화면의 사주 요약을 복사하거나 텍스트 파일, 이미지 카드(PNG)로 저장할 수 있어요.</p>' +
+    '<div class="actions">' +
+    '<button type="button" class="btn primary" id="btn-copy">요약 복사</button>' +
+    '<button type="button" class="btn" id="btn-download">텍스트 저장</button>' +
+    '<button type="button" class="btn" id="btn-card">요약 카드 저장</button>' +
+    '<span class="toast" id="toast" role="status" aria-live="polite">복사됐어요</span></div></div>';
+
   /* 결제 안내 (한국어 PDF 리포트) */
   html += '<aside class="paywall" id="report" aria-label="한국어 사주 리포트 안내">' +
     '<p class="pw-kicker">한국어 PDF 리포트 · SOLOKIT LAB</p>' +
@@ -1050,14 +1059,16 @@ function renderKO(inp, r, isExample){
   lines.push("※ 오락 및 자기성찰 참고용이며, 건강·투자·법률·사고를 단정하거나 조언하지 않습니다. (전통 명리 이론 기반 참고 해석)");
   lastTextReport = lines.join("\n");
 
-  document.getElementById("btn-copy").addEventListener("click", function(){
+  var koCopyBtn = document.getElementById("btn-copy");
+  if (koCopyBtn) koCopyBtn.addEventListener("click", function(){
     var toast = document.getElementById("toast");
-    function done(){ toast.classList.add("show"); setTimeout(function(){ toast.classList.remove("show"); }, 2000); }
+    function done(){ if(!toast) return; toast.classList.add("show"); setTimeout(function(){ toast.classList.remove("show"); }, 2000); }
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(lastTextReport).then(done, function(){ fallbackCopy(); done(); });
     } else { fallbackCopy(); done(); }
   });
-  document.getElementById("btn-download").addEventListener("click", function(){
+  var koDownloadBtn = document.getElementById("btn-download");
+  if (koDownloadBtn) koDownloadBtn.addEventListener("click", function(){
     var blob = new Blob([lastTextReport], {type:"text/plain;charset=utf-8"});
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
@@ -1065,7 +1076,8 @@ function renderKO(inp, r, isExample){
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function(){ URL.revokeObjectURL(a.href); }, 3000);
   });
-  document.getElementById("btn-card").addEventListener("click", function(){
+  var koCardBtn = document.getElementById("btn-card");
+  if (koCardBtn) koCardBtn.addEventListener("click", function(){
     try { downloadShareCard(lastCardData); }
     catch(err){ showToast("카드 저장을 준비하지 못했어요"); }
   });
@@ -1419,14 +1431,16 @@ function renderEN(inp, r, isExample){
   lines.push("※ For entertainment and self-reflection only; not medical, financial or legal advice. (Traditional Myeongli reference reading)");
   lastTextReport = lines.join("\n");
 
-  document.getElementById("btn-copy").addEventListener("click", function(){
+  var enCopyBtn = document.getElementById("btn-copy");
+  if (enCopyBtn) enCopyBtn.addEventListener("click", function(){
     var toast = document.getElementById("toast");
-    function done(){ toast.classList.add("show"); setTimeout(function(){ toast.classList.remove("show"); }, 2000); }
+    function done(){ if(!toast) return; toast.classList.add("show"); setTimeout(function(){ toast.classList.remove("show"); }, 2000); }
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(lastTextReport).then(done, function(){ fallbackCopy(); done(); });
     } else { fallbackCopy(); done(); }
   });
-  document.getElementById("btn-download").addEventListener("click", function(){
+  var enDownloadBtn = document.getElementById("btn-download");
+  if (enDownloadBtn) enDownloadBtn.addEventListener("click", function(){
     var blob = new Blob([lastTextReport], {type:"text/plain;charset=utf-8"});
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
