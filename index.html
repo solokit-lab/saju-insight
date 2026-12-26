@@ -262,6 +262,9 @@
   footer .privacy{display:block;margin-top:6px}
   footer .home-link{display:inline-block;margin-top:8px;color:var(--muted);font-weight:600;text-decoration:underline;text-underline-offset:2px}
   footer .home-link:hover{color:var(--ink)}
+  footer .foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-top:2px}
+  footer .foot-links a{color:var(--muted);font-weight:600;text-decoration:underline;text-underline-offset:2px;padding:6px 0}
+  footer .foot-links a:hover,footer .foot-links a:focus-visible{color:var(--ink)}
 
   @media (max-width:900px){
     .hero{grid-template-columns:1fr}
@@ -407,6 +410,11 @@
     <span data-en="The reading is reference content based on traditional Myeongli theory; do not use it as the basis for important decisions — enjoy it as a tool for self-understanding.">해석은 전통 명리 이론을 바탕으로 한 참고 콘텐츠이므로, 중요한 결정의 근거로 삼지 마시고 재미와 자기 이해의 도구로 활용해 주세요.</span>
     <span class="privacy" data-en="Privacy: the name and birth data you enter are never sent to a server and are calculated only in your browser's memory. They disappear when you refresh.">개인정보: 입력한 이름·생년월일시는 서버로 전송되지 않으며 브라우저 메모리에서만 계산됩니다. 새로고침하면 사라집니다.</span>
     <a class="home-link" href="https://solokit-lab.github.io/solokit-lab/" data-en="Solokit Lab · Free tools &amp; kits">Solokit Lab · 무료 도구 모음</a>
+    <nav class="foot-links" aria-label="Solokit Lab">
+      <a href="https://solokit-lab.github.io/cognify-snapshot/" target="_blank" rel="noopener noreferrer" data-en="Cognify Snapshot — free 3-minute cognitive style test →">Cognify Snapshot — 무료 3분 인지 스타일 테스트 →</a>
+      <a href="https://x.com/solokitlab" target="_blank" rel="noopener noreferrer">X · @solokitlab</a>
+      <a href="https://www.threads.com/@solokit.lab" target="_blank" rel="noopener noreferrer">Threads · @solokit.lab</a>
+    </nav>
   </footer>
 </div>
 <script>
@@ -1051,6 +1059,7 @@ function renderKO(inp, r, isExample){
     '<p>오늘 할 일·들어올 돈·연체를 한 탭에 정리하는 <b>무료 1탭 시트($0)</b>와 견적·파이프라인·콘텐츠·현금흐름 <b>4-Tracker 번들($49, 정가 $79)</b>이 같은 곳에 있어요.</p></div>' +
     '<a class="kit-link" href="https://solokitlab.gumroad.com/l/solopreneur-today-1-tab-lite?utm_source=saju-insight&utm_medium=webapp&utm_campaign=cross-sell&utm_content=lite" target="_blank" rel="noopener">무료 1탭 시트 받기 ($0) →</a>' +
     '<a class="kit-link" href="https://solokitlab.gumroad.com/l/solopreneur-operations-4-tracker-bundle?utm_source=saju-insight&utm_medium=webapp&utm_campaign=cross-sell&utm_content=bundle" target="_blank" rel="noopener">4-Tracker 번들 ($49) →</a>' +
+    '<a class="kit-link" href="https://solokit-lab.github.io/cognify-snapshot/" target="_blank" rel="noopener noreferrer">Cognify Snapshot 무료 테스트 (3분) →</a>' +
     '</aside>';
 
   document.getElementById("result").innerHTML = html;
@@ -1411,6 +1420,7 @@ function renderEN(inp, r, isExample){
     '<p>If your week also runs on invoices and quotes: the <b>Solopreneur Today 1-tab sheet ($0)</b> and the <b>Solopreneur Operations 4-Tracker Bundle ($49, regular $79)</b>.</p></div>' +
     '<a class="kit-link" href="https://solokitlab.gumroad.com/l/solopreneur-today-1-tab-lite?utm_source=saju-insight&utm_medium=webapp&utm_campaign=cross-sell&utm_content=lite" target="_blank" rel="noopener">Get the free sheet ($0) →</a>' +
     '<a class="kit-link" href="https://solokitlab.gumroad.com/l/solopreneur-operations-4-tracker-bundle?utm_source=saju-insight&utm_medium=webapp&utm_campaign=cross-sell&utm_content=bundle" target="_blank" rel="noopener">Get the 4-Tracker Bundle ($49) →</a>' +
+    '<a class="kit-link" href="https://solokit-lab.github.io/cognify-snapshot/" target="_blank" rel="noopener noreferrer">Try Cognify Snapshot — free 3-min test →</a>' +
     '</aside>';
 
   document.getElementById("result").innerHTML = html;
