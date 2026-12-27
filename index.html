@@ -4,29 +4,34 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" href="data:," />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b2a4a'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial,sans-serif' font-size='15' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
 <title id="page-title">자동 사주 프로그램 — 사주팔자·오행·십신 무료 계산</title>
-<meta name="description" content="생년월일시를 넣으면 만세력 절기 기준으로 사주팔자·오행 밸런스·십신과 궁금한 질문 10개 맛보기까지 바로 보여 주는 무료 사주 프로그램입니다. 모든 계산은 브라우저 안에서만 이루어지고 입력값은 저장·전송되지 않습니다." />
+<meta name="description" content="생년월일시를 넣으면 만세력 절기 기준 사주팔자·오행 밸런스·십신, 대운·올해 세운 미리보기, 궁금한 질문 10개 맛보기까지 바로 보여 주는 무료 사주 프로그램입니다. 모든 계산은 브라우저 안에서만 이루어지고 입력값은 저장·전송되지 않습니다." />
 <meta name="theme-color" content="#1b2a4a" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://solokit-lab.github.io/saju-insight/" />
 <meta property="og:title" content="자동 사주 프로그램 — 사주팔자·오행·십신 무료 계산" />
-<meta property="og:description" content="만세력 절기 기준 사주팔자와 오행·십신, 질문 10개 맛보기까지 한 번에. 서버 저장 없는 로컬 계산 프로그램." />
-<meta property="og:image" content="https://solokit-lab.github.io/saju-insight/og.png" />
+<meta property="og:description" content="만세력 절기 기준 사주팔자와 오행·십신, 대운·올해 세운 미리보기, 질문 10개 맛보기까지 한 번에. 서버 저장 없는 로컬 계산 프로그램." />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:image" content="https://solokit-lab.github.io/saju-insight/og.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="자동 사주 프로그램 — 사주팔자·오행·십신 무료 계산" />
-<meta name="twitter:description" content="만세력 절기 기준 사주팔자와 오행·십신, 질문 10개 맛보기까지 한 번에. 서버 저장 없는 로컬 계산 프로그램." />
-<meta name="twitter:image" content="https://solokit-lab.github.io/saju-insight/og.png" />
+<meta name="twitter:description" content="만세력 절기 기준 사주팔자와 오행·십신, 대운·올해 세운 미리보기, 질문 10개 맛보기까지 한 번에. 서버 저장 없는 로컬 계산 프로그램." />
+<meta name="twitter:image" content="https://solokit-lab.github.io/saju-insight/og.jpg" />
 <link rel="canonical" href="https://solokit-lab.github.io/saju-insight/" />
+<link rel="alternate" hreflang="ko" href="https://solokit-lab.github.io/saju-insight/" />
+<link rel="alternate" hreflang="en" href="https://solokit-lab.github.io/saju-insight/?lang=en" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://solokit-lab.github.io/saju-insight/#app","name":"Saju Insight","url":"https://solokit-lab.github.io/saju-insight/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","inLanguage":["ko","en"],"description":"A free Four Pillars (saju) chart from your birth date and time, built on a solar-term calendar. Runs entirely in the browser.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"isPartOf":{"@id":"https://solokit-lab.github.io/solokit-lab/#website"},"publisher":{"@id":"https://solokit-lab.github.io/solokit-lab/#org"}}</script>
 <style>
   :root{
     --bg:#eef1f5; --surface:#ffffff; --surface2:#f4f6f9; --ink:#16233a; --muted:#5b6a80;
-    --line:#d9e0ea; --indigo:#1b2a4a; --accent:#c73e2c; --accent-ink:#ffffff; --gold:#a87c24;
-    --wood:#2e7d4f; --fire:#c73e2c; --earth:#a87c24; --metal:#7c8594; --water:#24507e;
+    --line:#d9e0ea; --indigo:#1b2a4a; --accent:#c73e2c; --accent-ink:#ffffff; --gold:#8a6420;
+    --wood:#2e7d4f; --fire:#c73e2c; --earth:#8a6420; --metal:#5f6875; --water:#24507e;
     --shadow:0 10px 30px rgba(22,35,58,.08);
   }
   @media (prefers-color-scheme: dark){
@@ -320,6 +325,85 @@
   .pw-how strong{margin-right:6px}
   .pw-note{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted)}
   @media (max-width:520px){.pw-grid{grid-template-columns:1fr}.q-title{padding-right:0}.q-badge{position:static;display:inline-block;margin-top:6px}}
+
+/* ===== Solokit Lab saju-insight — 2026-12-27 mobile 390px patch block (S-1..S-6) ===== */
+/* S-6: --gold/--earth/--metal 는 라이트 :root 에서 직접 교체(다크 토큰 보존) */
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; } /* S-8-2 */
+
+/* S-1 */
+.lede-m, .notice-m { display: none; }
+@media (max-width: 520px) {
+  .wrap { padding: 10px 12px 40px; }
+  .lang-row { margin: 0 0 6px; }
+  .lang-btn { min-height: 44px; padding: 8px 14px; font-size: 13px; }
+  .disclaimer-top { padding: 0; margin-bottom: 10px; }
+  .disclaimer-top .tag, .disclaimer-top .notice-full { display: none; }
+  .disclaimer-top .notice-m { display: block; width: 100%; }
+  .notice-m > summary { min-height: 44px; display: flex; align-items: center; padding: 0 12px; font-size: 12.5px; font-weight: 700; color: var(--ink); cursor: pointer; list-style: none; }
+  .notice-m > summary::-webkit-details-marker { display: none; }
+  .notice-m > summary::after { content: "▾"; margin-left: 6px; color: var(--muted); }
+  .notice-m[open] > summary::after { content: "▴"; }
+  .notice-m p { margin: 0; padding: 0 12px 12px !important; font-size: 12.5px; line-height: 1.6; color: var(--ink); }
+  .hero { margin-bottom: 12px; gap: 0; }
+  .hero-copy { padding: 14px 14px 12px; }
+  .hero-copy h1 { font-size: 24px; line-height: 1.22; margin: 0 0 8px; }
+  .hero-copy > p:not(.lede-m) { display: none; }
+  .hero-copy .lede-m { display: block; margin: 0; font-size: 14px; line-height: 1.5; color: var(--muted); }
+  .feat { display: none; }
+  .hero-img { display: none; }
+  form.card { display: flex; flex-direction: column; padding: 14px 14px 16px; }
+  form.card > h2 { font-size: 19px; }
+  form.card .sub { margin-bottom: 10px; }
+  .field { margin-bottom: 10px; }
+  .field label { margin-bottom: 5px; }
+  input[type="text"], input[type="date"], input[type="time"], select, .seg button { min-height: 44px; }
+  details.adv { padding-top: 8px; margin-bottom: 10px; }
+  .field-name { order: 9; margin: 14px 0 0; }
+}
+@media (max-width: 380px) {
+  .hero-copy h1 { font-size: 22px; }
+  form.card { padding: 12px 12px 14px; }
+  .field { margin-bottom: 8px; }
+}
+
+/* S-2 */
+.q-cta-band { border: 1.5px solid var(--accent); border-radius: 14px; padding: 14px 13px 12px; background: var(--surface); box-shadow: var(--shadow); }
+.q-cta-h { display: block; font-size: 14px; font-weight: 800; line-height: 1.45; color: var(--ink); }
+.q-cta-p { margin: 6px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--ink); }
+.q-cta-btn { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: var(--accent); color: #fff; font-weight: 800; font-size: 15px; text-align: center; text-decoration: none; }
+.q-cta-sub { display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: 2px; color: var(--indigo); font-weight: 800; font-size: 13px; text-decoration: underline; text-underline-offset: 2px; }
+.q-cta-micro { margin: 4px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+.q-badge-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; text-decoration: none; color: #fff; background: var(--accent); border-color: var(--accent); font-weight: 800; font-size: 12.5px; }
+.q-locked { border: 1px dashed var(--line); border-radius: 12px; background: var(--surface2); }
+.q-locked > summary { min-height: 46px; display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; padding: 6px 12px; font-size: 13px; font-weight: 800; color: var(--ink); cursor: pointer; }
+.q-locked-note { font-size: 11.5px; font-weight: 600; color: var(--muted); }
+.q-locked[open] > summary { border-bottom: 1px solid var(--line); }
+.q-list-inner { margin: 8px; padding: 0; list-style: none; display: grid; gap: 8px; }
+.paywall { scroll-margin-top: 10px; }
+.sticky-buy { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 8px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)); background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -8px 24px rgba(22, 35, 58, .12); }
+.sticky-buy[hidden] { display: none; }
+.sb-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.sb-strong { font-size: 13px; font-weight: 800; line-height: 1.35; color: var(--ink); }
+.sb-sub { font-size: 11px; line-height: 1.35; color: var(--muted); }
+.sb-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 14px; border-radius: 11px; background: var(--accent); color: #fff; font-size: 13.5px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.sb-close { flex: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface2); color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; }
+@media (min-width: 641px) { .sticky-buy { display: none !important; } }
+
+/* S-3 */
+@media (max-width: 520px) { .pw-grid { grid-template-columns: 1fr; } }
+.pw-btn { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 12px; font-size: 15px; }
+.pw-single { margin: 10px 0 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface2); }
+.pw-single > summary { min-height: 48px; display: flex; align-items: center; padding: 0 12px; font-size: 13px; font-weight: 800; color: var(--ink); cursor: pointer; }
+.pw-single[open] > summary { border-bottom: 1px solid var(--line); }
+.pw-single .pw-opt { border: 0; background: transparent; padding: 12px; }
+.pw-micro { margin: 10px 0 0; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
+
+/* S-4 */
+.flow-mini { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 4px; }
+.flow-mini > summary { min-height: 46px; display: flex; align-items: center; font-size: 13.5px; font-weight: 800; color: var(--ink); cursor: pointer; }
+.flow-mini p { margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: var(--ink); }
+.flow-mini .flow-more { margin-top: 8px; }
+.flow-mini .flow-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -332,13 +416,18 @@
 
   <div class="disclaimer-top" role="note" aria-label="이용 안내">
     <span class="tag" data-en="Notice">이용 안내</span>
-    <p data-en="This tool is for <strong>entertainment and self-reflection</strong> only and <strong>does not predict or advise on health, investments, law or accidents.</strong> Your birth date and time are calculated only on this screen and are never stored or sent anywhere.">이 프로그램은 <strong>오락 및 자기성찰 참고용</strong>이며, <strong>건강·투자·법률·사고를 단정하거나 조언하지 않습니다.</strong> 입력한 생년월일시는 이 화면 안에서만 계산되고 어디에도 저장·전송되지 않습니다.</p>
+    <p class="notice-full" data-en="This tool is for <strong>entertainment and self-reflection</strong> only and <strong>does not predict or advise on health, investments, law or accidents.</strong> Your birth date and time are calculated only on this screen and are never stored or sent anywhere.">이 프로그램은 <strong>오락 및 자기성찰 참고용</strong>이며, <strong>건강·투자·법률·사고를 단정하거나 조언하지 않습니다.</strong> 입력한 생년월일시는 이 화면 안에서만 계산되고 어디에도 저장·전송되지 않습니다.</p>
+    <details class="notice-m">
+      <summary data-en="Notice · For entertainment and self-reflection only">이용 안내 · 오락·자기성찰 참고용</summary>
+      <p data-en="This tool is for <strong>entertainment and self-reflection</strong> only and <strong>does not predict or advise on health, investments, law or accidents.</strong> Your birth date and time are calculated only on this screen and are never stored or sent anywhere.">이 프로그램은 <strong>오락 및 자기성찰 참고용</strong>이며, <strong>건강·투자·법률·사고를 단정하거나 조언하지 않습니다.</strong> 입력한 생년월일시는 이 화면 안에서만 계산되고 어디에도 저장·전송되지 않습니다.</p>
+    </details>
   </div>
 
   <div class="hero">
     <div class="hero-copy">
       <h1 data-en="Enter your birth date and time<br>and <span class=&quot;red&quot;>your four pillars</span> appear at once">생년월일시를 넣으면<br><span class="red">사주팔자</span>가 바로 나옵니다</h1>
       <p data-en="Using the solar-term calendar (Ipchun, Gyeongchip and so on as boundaries) it sets your year, month, day and hour pillars, then reads the Five Elements, Ten Gods, and the flow of Daeun and Sewun in one go.">절기(입춘·경칩 등) 경계까지 계산하는 만세력 기준으로 년주·월주·일주·시주를 세우고, 오행 분포와 십신, 궁금한 질문 10개 맛보기까지 한 번에 보여 드립니다.</p>
+      <p class="lede-m" data-en="Enter your birth date and time — your Four Pillars, Five Elements and a 3-line sample from ten questions appear right away.">생년월일시를 넣으면 만세력 절기 기준 사주팔자·오행 분포·질문 10개 맛보기까지 바로 나옵니다.</p>
       <div class="feat">
         <span data-en="Solar-term calendar">만세력 절기 계산</span><span data-en="Five Elements · Ten Gods">오행 · 십신 분석</span><span data-en="90-year Daeun cycle">질문 10개 맛보기</span><span data-en="This year's Sewun">오행 · 십신 요약</span><span data-en="Save the report">리포트 저장</span>
       </div>
@@ -352,7 +441,7 @@
       <p class="sub" data-en="Enter your birth date in the solar (Gregorian) calendar.">양력 생년월일 기준으로 입력해 주세요.</p>
       <div class="error" id="form-error" role="alert"></div>
 
-      <div class="field">
+      <div class="field field-name">
         <label for="f-name" data-en="Name (optional)">이름 (선택)</label>
         <input type="text" id="f-name" placeholder="리포트에 표시할 이름" data-en-placeholder="Name shown on the report" autocomplete="off" maxlength="20" />
       </div>
@@ -401,7 +490,17 @@
       <p class="form-note" data-en="Your input is calculated only on this screen and is never stored or sent anywhere.">입력한 정보는 이 화면 안에서만 계산되고 어디에도 저장·전송되지 않습니다.</p>
     </form>
 
-    <div id="result" aria-live="polite"></div>
+    <div id="result"></div>
+    <div id="sr-status" class="sr-only" role="status" aria-live="polite"></div>
+  </div>
+
+  <div class="sticky-buy" id="sticky-buy" hidden role="region" aria-label="한국어 PDF 리포트 바로가기">
+    <div class="sb-copy">
+      <span class="sb-strong">질문 10개 전체 답 · 종합 $3.99</span>
+      <span class="sb-sub">1회 결제 · 1영업일 이내 이메일</span>
+    </div>
+    <a class="sb-btn" href="#report">리포트 보기</a>
+    <button type="button" class="sb-close" id="sticky-buy-close" aria-label="닫기">×</button>
   </div>
 
   <footer>
@@ -881,6 +980,7 @@ var LAST_RESULT = null;
 var LINK_KO_SINGLE = "https://solokitlab.gumroad.com/l/saju-ko-single-report?utm_source=saju-insight&utm_medium=webapp&utm_campaign=saju-report-ko&utm_content=single";
 var LINK_KO_FULL = "https://solokitlab.gumroad.com/l/saju-ko-full-report?utm_source=saju-insight&utm_medium=webapp&utm_campaign=saju-report-ko&utm_content=full";
 var LINK_EN_KIT = "https://solokitlab.gumroad.com/l/saju-insight-workbook-kit?utm_source=saju-insight&utm_medium=webapp&utm_campaign=saju-workbook&utm_content=en";
+var LINK_EN_KIT_MID = LINK_EN_KIT.replace("utm_content=en", "utm_content=en-mid");
 
 function pad2(n){ return String(n).padStart(2, "0"); }
 
@@ -1006,26 +1106,67 @@ function renderKO(inp, r, isExample){
   html += '<span class="chip">일간 강약 <b>' + r.strength + '</b></span>';
   html += '<span class="chip">보완 오행 <b>' + ELEMENTS[r.yongsinEl].n + ELEMENTS[r.yongsinEl].h + ' · ' + ELEMENTS[r.yongsinEl].en + '</b></span>';
   r.sinsal.forEach(function(s){ html += '<span class="chip">' + s.name + '</span>'; });
-  html += '</div></div>';
+  /* ▼ S-4: 대운·올해 세운 미리보기 (buildReport의 '운의 흐름 — 대운과 올해' 재사용) */
+  var flowSec = rep.sections.filter(function(s){ return s.h.indexOf('운의 흐름') === 0; })[0] || rep.sections[rep.sections.length - 1];
+  var curDaeunTxt = r.curDaeun ? pillarName(r.curDaeun) + ' (' + r.curDaeun.age + '세~)' : '첫 대운 전';
+  var curSeunTxt = STEMS[r.seun[0].stem].n + BRANCHES[r.seun[0].branch].n + ' (' + r.seun[0].sipsin + ')';
+  html += '<span class="chip">현재 대운 <b>' + curDaeunTxt + '</b></span>' +
+          '<span class="chip">' + r.curSajuYear + '년 세운 <b>' + curSeunTxt + '</b></span>';
+  html += '</div>';
+  html += '<details class="flow-mini" id="flow-preview"><summary>대운(10년 흐름) · 올해 세운 미리보기 — 무료 3줄</summary>' +
+    flowSec.p.slice(0, 3).map(function(t){ return '<p>' + esc(t) + '</p>'; }).join('') +
+    '<p class="flow-more"><a href="#report">질문 10개 전체 답 · 종합 $3.99 →</a></p></details>';
+  html += '</div>';
 
-  /* 궁금한 질문 10개 목록 + 1번 맛보기 3줄 */
+  /* 궁금한 질문 10개 목록 + 1번 맛보기 3줄 (S-2: Q1 아래 전환 밴드 + Q2~Q10 접기) */
   var teaser = teaserLinesOf(r, inp.sex);
+  var nameTxt = inp.name ? esc(inp.name) + '님' : '내';
   html += '<div class="card q-card" id="questions"><h2>궁금한 질문 10가지</h2>' +
     '<p class="sub">1번 질문의 맛보기 3줄까지는 무료로 볼 수 있어요. 나머지 9개 질문의 답은 한국어 PDF 리포트에서 확인하실 수 있습니다.</p>';
   html += '<ol class="q-list">';
+  /* Q1 (기존 그대로) */
+  html += '<li class="q-item open"><div class="q-title">Q1. ' + esc(KO_QUESTIONS[0].t) + '</div>' +
+    '<div class="q-sub">' + esc(KO_QUESTIONS[0].s) + '</div>' +
+    '<ul class="q-teaser">' + teaser.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
+    '<span class="q-badge free">맛보기 3줄 무료</span></li>';
+  /* ▼ S-2: Q1 맛보기 바로 아래 인라인 전환 밴드 (Q2~Q10 앞, 가치 절정 지점) */
+  html += '<li class="q-cta-band">' +
+    '<strong class="q-cta-h">Q1 맛보기 3줄은 무료입니다. Q2~Q10의 답은 한국어 PDF 리포트에 있습니다.</strong>' +
+    '<p class="q-cta-p">' + nameTxt + ' 사주팔자(<b>' + esc(rep.pillarsStr) + '</b>)를 기준으로 질문 10개의 답과 사주 요약을 A4 8~12쪽 한국어 PDF로 정리해 드립니다. 질문 1개($1.99)부터, 10개 전부는 $3.99입니다.</p>' +
+    '<a class="q-cta-btn" href="#report">종합 리포트 $3.99로 10개 답 받기 →</a>' +
+    '<a class="q-cta-sub" href="#report">질문 1개만 $1.99로 받기</a>' +
+    '<p class="q-cta-micro">Gumroad 안전 결제 · 1회 결제 · 구독 없음 · 결제 후 입력서 작성 → 1영업일 이내 이메일 발송</p>' +
+    '</li>';
+  /* ▼ S-2: Q2~Q10은 접기(기본 닫힘) — 제목은 모두 DOM에 남아 검색·스크린리더 접근 가능 */
+  html += '<li class="q-locked-wrap"><details class="q-locked"><summary>잠긴 질문 9개 보기 — Q2~Q10 <span class="q-locked-note">답은 한국어 PDF 리포트에</span></summary><ol class="q-list q-list-inner">';
   KO_QUESTIONS.forEach(function(q, i){
-    if (i === 0){
-      html += '<li class="q-item open"><div class="q-title">Q1. ' + esc(q.t) + '</div>' +
-        '<div class="q-sub">' + esc(q.s) + '</div>' +
-        '<ul class="q-teaser">' + teaser.map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
-        '<span class="q-badge free">맛보기 3줄 무료</span></li>';
-    } else {
-      html += '<li class="q-item"><div class="q-title">Q' + (i + 1) + '. ' + esc(q.t) + '</div>' +
-        '<div class="q-sub">' + esc(q.s) + '</div>' +
-        '<span class="q-badge">리포트에서 확인</span></li>';
-    }
+    if (i === 0) return;
+    html += '<li class="q-item"><div class="q-title">Q' + (i + 1) + '. ' + esc(q.t) + '</div>' +
+      '<div class="q-sub">' + esc(q.s) + '</div>' +
+      '<a class="q-badge q-badge-link" href="#report">리포트에서 확인 ↓</a></li>';
   });
+  html += '</ol></details></li>';
   html += '</ol></div>';
+
+  /* 결제 안내 (한국어 PDF 리포트) — S-3: 추천(종합 $3.99) 전폭 첫 카드, 진행 방법을 버튼 위로 */
+  var koTitle = (inp.name ? esc(inp.name) + '님의 사주(' + esc(rep.pillarsStr) + '), ' : '');
+  html += '<aside class="paywall" id="report" aria-label="한국어 사주 리포트 안내">' +
+    '<p class="pw-kicker">한국어 PDF 리포트 · SOLOKIT LAB</p>' +
+    '<h2>' + koTitle + '질문 10개 전체의 답을 한국어 PDF로 받아보세요</h2>' +
+    '<p class="pw-lead">방금 화면에서 본 사주팔자와 오행·십신 요약에, Q2~Q10까지 질문 열 개의 답을 더해 A4 8~12쪽 한국어 PDF로 정리해 드립니다. Q1 맛보기 3줄은 무료로 보셨고, 나머지 아홉 개가 이 리포트에 들어 있습니다.</p>' +
+    '<p class="pw-how"><strong>진행 방법</strong> 결제 → 주문 입력서 작성(생년월일시·성별·질문·이메일, 1분) → 1영업일 이내 이메일로 PDF 발송</p>' +
+    '<div class="pw-grid">' +
+      '<div class="pw-opt rec"><div class="pw-opt-h">종합 <small>질문 10개 전부 · 추천</small></div><div class="pw-price">$3.99</div>' +
+        '<p>질문 10개 전부에 대한 답 + 사주 요약 (A4 8~12쪽 · 한국어 PDF)<br><b>질문 1개($1.99) 3개면 $5.97 — 종합은 10개 전부 $3.99</b></p>' +
+        '<a class="pw-btn primary" href="' + LINK_KO_FULL + '" target="_blank" rel="noopener">종합 리포트 $3.99 받기 →</a></div>' +
+    '</div>' +
+    '<details class="pw-single"><summary>질문 1개만 필요하신가요? — 단건 $1.99</summary>' +
+      '<div class="pw-opt"><div class="pw-opt-h">단건 <small>질문 1개</small></div><div class="pw-price">$1.99</div>' +
+      '<p>궁금한 질문 1개에 대한 답 + 사주 요약 (A4 4~6쪽 · 한국어 PDF)</p>' +
+      '<a class="pw-btn" href="' + LINK_KO_SINGLE + '" target="_blank" rel="noopener">단건 리포트 $1.99 받기 →</a></div></details>' +
+    '<p class="pw-note">오락·자기성찰 참고용이며 건강·자식운·투자·법률 등 중요한 일을 단정하거나 조언하지 않습니다. 수집 항목(생년월일시·성별·질문·이메일)은 리포트 작성·발송 목적에만 사용하고 발송 완료 후 7일 이내에 파기하며, 주문 정보를 입력하시면 이 수집·이용에 동의한 것으로 봅니다. 발송에 실패하거나 파일이 열리지 않으면 구매하신 Gumroad 영수증에 답장해 주시면 다시 보내드립니다.</p>' +
+    '<p class="pw-micro">Gumroad 안전 결제 · 1회 결제 · 구독 없음 · 디지털 PDF 특성상 단순 변심 환불은 Gumroad 디지털 상품 정책을 따릅니다</p>' +
+    '</aside>';
 
   /* 요약 복사·저장 */
   html += '<div class="card"><h2>요약 저장</h2>' +
@@ -1036,23 +1177,6 @@ function renderKO(inp, r, isExample){
     '<button type="button" class="btn" id="btn-card">요약 카드 저장</button>' +
     '<span class="toast" id="toast" role="status" aria-live="polite">복사됐어요</span></div></div>';
 
-  /* 결제 안내 (한국어 PDF 리포트) */
-  html += '<aside class="paywall" id="report" aria-label="한국어 사주 리포트 안내">' +
-    '<p class="pw-kicker">한국어 PDF 리포트 · SOLOKIT LAB</p>' +
-    '<h2>질문 10개 전체를 한국어 PDF로 받아보세요</h2>' +
-    '<p class="pw-lead">생년월일시로 뽑은 내 사주팔자, 궁금한 질문까지 한 번에 정리해 드립니다. 연애·결혼·일·돈 등 질문 10개에 대한 답을 한국어 PDF 리포트로 받아보세요. 맛보기 3줄을 먼저 보고, 종합 리포트로 전체를 확인할 수 있습니다.</p>' +
-    '<div class="pw-grid">' +
-      '<div class="pw-opt"><div class="pw-opt-h">단건 <small>질문 1개</small></div><div class="pw-price">$1.99</div>' +
-        '<p>궁금한 질문 1개에 대한 답 + 사주 요약<br>(A4 4~6쪽 · 한국어 PDF)</p>' +
-        '<a class="pw-btn" href="' + LINK_KO_SINGLE + '" target="_blank" rel="noopener">단건 리포트 받기 →</a></div>' +
-      '<div class="pw-opt rec"><div class="pw-opt-h">종합 <small>질문 10개 전부</small></div><div class="pw-price">$3.99</div>' +
-        '<p>질문 10개 전부에 대한 답 + 사주 요약<br>(A4 8~12쪽 · 한국어 PDF)</p>' +
-        '<a class="pw-btn primary" href="' + LINK_KO_FULL + '" target="_blank" rel="noopener">종합 리포트 받기 →</a></div>' +
-    '</div>' +
-    '<p class="pw-compare">질문 1개 $1.99, 3개면 $5.97 — <strong>종합 리포트(10개 전부) $3.99</strong>가 더 알뜰합니다.</p>' +
-    '<p class="pw-how"><strong>진행 방법</strong> 결제 후 영수증과 함께 받는 주문 안내 PDF의 입력서에 주문 정보(생년월일시·성별·질문·받으실 이메일)를 입력(수집·이용 동의)하시면 1영업일 이내에 한국어 PDF를 이메일로 보내드립니다.</p>' +
-    '<p class="pw-note">오락·자기성찰 참고용이며 건강·자식운·투자·법률 등 중요한 일을 단정하거나 조언하지 않습니다. 수집 항목(생년월일시·성별·질문·이메일)은 리포트 작성·발송 목적에만 사용하고 발송 완료 후 7일 이내에 파기하며, 주문 정보를 입력하시면 이 수집·이용에 동의한 것으로 봅니다. 발송에 실패하거나 파일이 열리지 않으면 구매하신 Gumroad 영수증에 답장해 주시면 다시 보내드립니다.</p>' +
-    '</aside>';
   /* Solokit Lab 교차 CTA — 무료 1탭 시트($0) · 4-Tracker 번들($49) (2026-12-25) */
   html += '<aside class="kit-banner cross-sell" aria-label="Solokit Lab 무료 도구">' +
     '<div class="kit-copy"><strong>1인 사업의 할 일·미수금을 정리한다면</strong>' +
@@ -1099,6 +1223,10 @@ function renderKO(inp, r, isExample){
     try { downloadShareCard(lastCardData); }
     catch(err){ showToast("카드 저장을 준비하지 못했어요"); }
   });
+
+  /* ▼ S-8-2: sr-only status announcement */
+  var koSr = document.getElementById("sr-status");
+  if (koSr) koSr.textContent = (LANG === "en") ? "Chart updated." : "사주팔자 결과가 갱신되었습니다.";
 }
 
 /* ============ English mode — free chart + $4.99 workbook kit ============ */
@@ -1363,6 +1491,11 @@ function renderEN(inp, r, isExample){
   html += '<span class="chip">Helpful element <b>' + ELEMENTS[r.yongsinEl].en + ' · ' + ELEMENTS[r.yongsinEl].h + '</b></span>';
   r.sinsal.forEach(function(s){ html += '<span class="chip" title="' + (SINSAL_EN[s.name] || "") + '">' + s.name + '</span>'; });
   html += '</div></div>';
+  /* ▼ S-8-3: English mid-page workbook CTA (right after Five Elements, before Daeun) */
+  html += '<aside class="kit-banner" id="workbook-mid" aria-label="Workbook kit">' +
+    '<div class="kit-copy"><strong>Want to keep this chart? $4.99 workbook</strong>' +
+    '<p>The free chart shows today. The 8-page workbook adds the Five Elements checklist, question notes and a 30-day record sheet (PDF, one-time).</p></div>' +
+    '<a class="kit-link" href="' + LINK_EN_KIT_MID + '" target="_blank" rel="noopener">See the $4.99 workbook →</a></aside>';
 
   html += '<div class="card"><h2>Ten-year cycles (Daeun)</h2><p class="sub">The larger rhythm that shifts every ten years from age ' + r.startYears +
     (r.startMonths ? ' ' + r.startMonths + ' months' : '') + '. ' + (r.forward ? "Forward" : "Backward") + ' cycle.</p><div class="flow">';
@@ -1378,7 +1511,7 @@ function renderEN(inp, r, isExample){
   html += '</div></div>';
 
   var syFrom = r.seun20[0].year, syTo = r.seun20[r.seun20.length - 1].year;
-  html += '<div class="card" id="seun20"><h2>Next 20 years — annual cycles (Sewun) ' + syFrom + '–' + syTo + '</h2>' +
+  html += '<div class="card" id="seun20"><h2>This year + next 20 — annual cycles (Sewun) ' + syFrom + '–' + syTo + '</h2>' +
     '<p class="sub">Each year changes at Ipchun. Tap a year to see its stem, branch and Ten Gods in plain English. Based on traditional Myeongli theory, for reference only.</p>' +
     '<div class="sy-grid" id="seun-timeline" role="group" aria-label="Annual cycles from ' + syFrom + ' to ' + syTo + '">';
   r.seun20.forEach(function(y, i){
@@ -1411,7 +1544,7 @@ function renderEN(inp, r, isExample){
     '<li><span class="kit-tag">Free</span> <span class="kit-eq">=</span> <span>Chart summary · annual cycle overview</span></li>' +
     '<li><span class="kit-tag kit-tag-paid">Paid workbook</span> <span class="kit-eq">=</span> <span>Five Elements checklist · question notes · record sheet (PDF)</span></li>' +
     '</ul></div>' +
-    '<a class="kit-link" href="' + LINK_EN_KIT + '" target="_blank" rel="noopener">View the workbook ($4.99)</a>' +
+    '<a class="kit-link" href="' + LINK_EN_KIT + '" target="_blank" rel="noopener">Get the $4.99 workbook →</a>' +
     '<p class="kit-note">For reflection and entertainment only; results are not guaranteed. Downloads are not refundable for a change of mind; if a file is faulty we will resend or help. Your birth data is calculated only in this browser.</p>' +
     '</aside>';
   /* Solokit Lab cross-sell — free 1-tab sheet ($0) & 4-Tracker Bundle ($49) (2026-12-25) */
@@ -1474,9 +1607,12 @@ function renderEN(inp, r, isExample){
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function(){ URL.revokeObjectURL(a.href); }, 3000);
   });
+  /* ▼ S-8-2: sr-only status announcement */
+  var enSr = document.getElementById("sr-status");
+  if (enSr) enSr.textContent = (LANG === "en") ? "Chart updated." : "사주팔자 결과가 갱신되었습니다.";
 }
 
-/* dispatcher */
+/* dispatcher — 기존 render() 마지막에 attachStickyBuy(); 한 줄 추가 */
 function render(inp, r, isExample){
   LAST_RESULT = {inp:inp, r:r, isExample:isExample};
   try {
@@ -1485,7 +1621,34 @@ function render(inp, r, isExample){
   } catch(err){
     if (window.console && console.error) console.error(err);
   }
+  attachStickyBuy();   /* ▼ S-2e 추가 */
 }
+
+/* ===== S-2e: 하단 고정 바 — 예시 결과엔 숨김, #report가 화면 25% 이상 들어오면 숨김 ===== */
+var stickyBuyClosed = false, stickyObs = null;
+function setBottomPad(on){
+  if (on) document.documentElement.style.setProperty("--bottom-padding", "84px");
+  else document.documentElement.style.removeProperty("--bottom-padding");
+}
+function attachStickyBuy(){
+  var sb = document.getElementById("sticky-buy"); if (!sb) return;
+  if (stickyObs){ stickyObs.disconnect(); stickyObs = null; }
+  var rp = document.getElementById("report");
+  var ok = (LANG === "ko") && !!rp && LAST_RESULT && !LAST_RESULT.isExample && !stickyBuyClosed && ("IntersectionObserver" in window);
+  if (!ok){ sb.hidden = true; setBottomPad(false); return; }
+  sb.hidden = false; setBottomPad(true);
+  stickyObs = new IntersectionObserver(function(es){
+    var e = es[0];
+    var cover = e.isIntersecting && e.intersectionRatio >= 0.25;
+    sb.hidden = cover || stickyBuyClosed;
+    setBottomPad(!sb.hidden);
+  }, { threshold: [0, 0.25] });
+  stickyObs.observe(rp);
+}
+(function(){
+  var c = document.getElementById("sticky-buy-close");
+  if (c) c.addEventListener("click", function(){ stickyBuyClosed = true; attachStickyBuy(); });
+})();
 
 /* static UI strings language switch */
 function applyStaticLang(){
@@ -1511,9 +1674,42 @@ function applyStaticLang(){
   if (t) t.textContent = (LANG === "en")
     ? "Free Saju Chart — Four Pillars, Five Elements, Daeun & Sewun calculator"
     : "자동 사주 프로그램 — 사주팔자·오행·십신 무료 계산";
+
+  /* ▼ S-7: EN/KO 메타 갱신 — description·og·twitter·locale */
+  var S_META = {
+    ko: {
+      desc: "생년월일시를 넣으면 만세력 절기 기준 사주팔자·오행 밸런스·십신, 대운·올해 세운 미리보기, 궁금한 질문 10개 맛보기까지 바로 보여 주는 무료 사주 프로그램입니다. 모든 계산은 브라우저 안에서만 이루어지고 입력값은 저장·전송되지 않습니다.",
+      ogTitle: "자동 사주 프로그램 — 사주팔자·오행·십신 무료 계산",
+      ogDesc: "만세력 절기 기준 사주팔자와 오행·십신, 대운·올해 세운 미리보기, 질문 10개 맛보기까지 한 번에. 서버 저장 없는 로컬 계산 프로그램.",
+      locale: "ko_KR"
+    },
+    en: {
+      desc: "Free Saju chart — Four Pillars, Five Elements, Daeun ten-year cycles and a 21-year Sewun timeline, calculated on the solar-term calendar in your browser.",
+      ogTitle: "Free Saju Chart — Four Pillars, Five Elements, Daeun & Sewun calculator",
+      ogDesc: "Enter your birth date and time for a Four Pillars chart, Five Elements balance, Daeun cycles, a 21-year Sewun timeline and a free three-line preview. Runs in your browser; nothing is sent.",
+      locale: "en_US"
+    }
+  }[LANG === "en" ? "en" : "ko"];
+  (function(m){
+    function setMeta(sel, val){ var e = document.querySelector(sel); if (e) e.setAttribute("content", val); }
+    setMeta('meta[name="description"]', m.desc);
+    setMeta('meta[property="og:title"]', m.ogTitle);
+    setMeta('meta[property="og:description"]', m.ogDesc);
+    setMeta('meta[name="twitter:title"]', m.ogTitle);
+    setMeta('meta[name="twitter:description"]', m.ogDesc);
+    var loc = document.querySelector('meta[property="og:locale"]');
+    if (!loc){ loc = document.createElement("meta"); loc.setAttribute("property", "og:locale"); document.head.appendChild(loc); }
+    loc.setAttribute("content", m.locale);
+  })(S_META);
 }
 function setLang(l){
   LANG = (l === "en") ? "en" : "ko";
+  /* ▼ S-8-5 (P2): keep ?lang= in the address bar */
+  try {
+    var u = new URL(window.location.href);
+    if (LANG === "en") u.searchParams.set("lang", "en"); else u.searchParams.delete("lang");
+    window.history.replaceState(null, "", u.pathname + (u.search || "") + u.hash);
+  } catch(e){}
   applyStaticLang();
   if (LAST_RESULT) render(LAST_RESULT.inp, LAST_RESULT.r, LAST_RESULT.isExample);
 }
