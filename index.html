@@ -31,6 +31,8 @@
 <link rel="alternate" hreflang="x-default" href="https://solokit-lab.github.io/saju-insight/" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://solokit-lab.github.io/saju-insight/#app","name":"Saju Insight","url":"https://solokit-lab.github.io/saju-insight/","image":"https://solokit-lab.github.io/saju-insight/og.jpg","applicationCategory":"UtilitiesApplication","operatingSystem":"Any modern web browser","inLanguage":["ko","en"],"isAccessibleForFree":true,"description":"A free Four Pillars (saju) chart from your birth date and time, built on a solar-term calendar. Runs entirely in the browser.","featureList":["Four Pillars (year, month, day, hour) on a solar-term calendar","Five Elements balance and Ten Gods (sipsin)","Current Daeun and this-year Sewun preview (Korean)","Nine ten-year Daeun cycles and a 21-year Sewun timeline (English)","Ten questions with a free three-line sample","Summary copy or PNG card saved in the browser"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"isPartOf":{"@id":"https://solokit-lab.github.io/solokit-lab/#website"},"publisher":{"@id":"https://solokit-lab.github.io/solokit-lab/#org"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://solokit-lab.github.io/saju-insight/#faq-saju","inLanguage":"ko","mainEntity":[{"@type":"Question","name":"무료로 어디까지 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"사주팔자 4기둥, 오행 분포·밸런스, 십신 칩, 대운·세운 미리보기 3줄, 질문 10개 중 Q1 맛보기 3줄이 무료입니다."}},{"@type":"Question","name":"유료 리포트에는 무엇이 들어 있나요?","acceptedAnswer":{"@type":"Answer","text":"질문 10개 전부의 답과 사주 요약을 담은 A4 8~12쪽 한국어 PDF입니다. 단건 $1.99, 종합 $3.99입니다."}},{"@type":"Question","name":"사주는 어떤 기준으로 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"입춘·경칩 등 절기 경계를 천문 계산한 만세력 기준입니다. 절기 경계 약 10분 안쪽 출생이면 월주·년주가 다를 수 있습니다."}},{"@type":"Question","name":"제 생년월일시는 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"브라우저 메모리에서만 계산되고 서버로 전송·저장되지 않습니다. 새로고침하면 사라집니다."}},{"@type":"Question","name":"결제 후 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"즉시 다운로드가 아닙니다. Gumroad 결제 후 주문 입력서를 작성하면 1영업일 이내에 이메일로 PDF를 보내 드립니다."}},{"@type":"Question","name":"이메일을 못 받았거나 환불받고 싶어요.","acceptedAnswer":{"@type":"Answer","text":"Gumroad 영수증에 답장해 주시면 확인 후 다시 보내 드립니다. 결제는 USD, 환불은 Gumroad 기본 정책입니다."}},{"@type":"Question","name":"이 리포트로 중요한 결정을 해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 오락·자기성찰 참고용이며 건강·자식운·투자·법률 등 중요한 일을 단정하거나 조언하지 않습니다."}},{"@type":"Question","name":"제 정보는 얼마나 보관하나요?","acceptedAnswer":{"@type":"Answer","text":"수집한 생년월일시·성별·질문·이메일은 리포트 작성·발송 목적에만 쓰고, 발송 완료 후 7일 이내에 파기합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://solokit-lab.github.io/saju-insight/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Solokit Lab","item":"https://solokit-lab.github.io/solokit-lab/"},{"@type":"ListItem","position":2,"name":"Saju Insight","item":"https://solokit-lab.github.io/saju-insight/"}]}</script>
 <style>
   :root{
     --bg:#eef1f5; --surface:#ffffff; --surface2:#f4f6f9; --ink:#16233a; --muted:#5b6a80;
@@ -408,6 +410,22 @@
 .flow-mini p { margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: var(--ink); }
 .flow-mini .flow-more { margin-top: 8px; }
 .flow-mini .flow-more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; color: var(--accent); }
+/* ===== v3.1 (2026-12-28) 신뢰 배지·FAQ — 사주 인사이트 ===== */
+.trust-chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.trust-chips li{display:inline-flex;align-items:center;min-height:28px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface2);font-size:12px;font-weight:700;line-height:1.35;color:var(--ink)}
+.faq{margin:22px 0 0;padding:clamp(16px,4vw,22px);background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.faq h2{font-family:"Noto Serif KR","Nanum Myeongjo","AppleMyeongjo","Batang",serif;font-size:20px;font-weight:700;margin:0 0 4px}
+.faq-lead{margin:0 0 12px;font-size:13px;line-height:1.55;color:var(--muted)}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.faq-item + .faq-item{margin-top:8px}
+.faq-item > summary{position:relative;min-height:48px;display:flex;align-items:center;padding:10px 38px 10px 14px;font-size:14px;font-weight:800;line-height:1.4;color:var(--ink);cursor:pointer;list-style:none}
+.faq-item > summary::-webkit-details-marker{display:none}
+.faq-item > summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:18px;font-weight:700;line-height:1;color:var(--muted)}
+.faq-item[open] > summary::after{content:"\2212"}
+.faq-item > summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:12px}
+.faq-item > p{margin:0;padding:0 14px 14px;font-size:13.5px;line-height:1.6;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+html[lang="en"] .lang-ko{display:none !important}
+html[lang="ko"] .lang-en{display:none !important}
 </style>
 </head>
 <body>
@@ -492,6 +510,12 @@
 
       <button type="submit" class="cta" data-en="Draw my four pillars">사주팔자 뽑기</button>
       <p class="form-note" data-en="Your input is calculated only on this screen and is never stored or sent anywhere.">입력한 정보는 이 화면 안에서만 계산되고 어디에도 저장·전송되지 않습니다.</p>
+  <ul class="trust-chips" aria-label="신뢰 안내">
+    <li data-en="Calculated in your browser">브라우저에서만 계산</li>
+    <li data-en="Never sent to a server">입력값 서버 전송 없음</li>
+    <li data-en="No sign-up, no login">회원가입·로그인 없음</li>
+    <li data-en="For reflection &amp; fun">오락·자기성찰 참고용</li>
+  </ul>
     </form>
 
     <div id="result"></div>
@@ -506,6 +530,81 @@
     <a class="sb-btn" href="#report">리포트 보기</a>
     <button type="button" class="sb-close" id="sticky-buy-close" aria-label="닫기">×</button>
   </div>
+
+  <section class="faq" id="faq-saju" aria-label="자주 묻는 질문 / Frequently asked questions">
+    <div class="lang-ko" lang="ko">
+      <h2>자주 묻는 질문</h2>
+      <p class="faq-lead">무료 범위·개인정보·결제 후 수령 방법을 먼저 확인하세요.</p>
+      <details class="faq-item">
+        <summary>무료로 어디까지 볼 수 있나요?</summary>
+        <p>사주팔자 4기둥, 오행 분포·밸런스, 십신 칩, 대운·세운 미리보기 3줄, 질문 10개 중 Q1 맛보기 3줄이 무료입니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>유료 리포트에는 무엇이 들어 있나요?</summary>
+        <p>질문 10개 전부의 답과 사주 요약을 담은 A4 8~12쪽 한국어 PDF입니다. 단건 $1.99, 종합 $3.99입니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>사주는 어떤 기준으로 계산되나요?</summary>
+        <p>입춘·경칩 등 절기 경계를 천문 계산한 만세력 기준입니다. 절기 경계 약 10분 안쪽 출생이면 월주·년주가 다를 수 있습니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>제 생년월일시는 어디에 저장되나요?</summary>
+        <p>브라우저 메모리에서만 계산되고 서버로 전송·저장되지 않습니다. 새로고침하면 사라집니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>결제 후 얼마나 걸리나요?</summary>
+        <p>즉시 다운로드가 아닙니다. Gumroad 결제 후 주문 입력서를 작성하면 1영업일 이내에 이메일로 PDF를 보내 드립니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>이메일을 못 받았거나 환불받고 싶어요.</summary>
+        <p>Gumroad 영수증에 답장해 주시면 확인 후 다시 보내 드립니다. 결제는 USD, 환불은 Gumroad 기본 정책입니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>이 리포트로 중요한 결정을 해도 되나요?</summary>
+        <p>아닙니다. 오락·자기성찰 참고용이며 건강·자식운·투자·법률 등 중요한 일을 단정하거나 조언하지 않습니다.</p>
+      </details>
+      <details class="faq-item">
+        <summary>제 정보는 얼마나 보관하나요?</summary>
+        <p>수집한 생년월일시·성별·질문·이메일은 리포트 작성·발송 목적에만 쓰고, 발송 완료 후 7일 이내에 파기합니다.</p>
+      </details>
+    </div>
+    <div class="lang-en" lang="en">
+      <h2>Frequently asked questions</h2>
+      <p class="faq-lead">What is free, how your data is handled and how the $4.99 workbook arrives.</p>
+      <details class="faq-item">
+        <summary>What do I get for free?</summary>
+        <p>Four Pillars, the Five Elements balance, Ten Gods, your Daeun cycles and a 21-year Sewun timeline, plus a written chart reading.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What is in the $4.99 workbook?</summary>
+        <p>An 8-page A4 PDF workbook (English, print-ready), a printable checklist in English and Korean, and a README.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is the workbook a personal reading?</summary>
+        <p>No. It is a method workbook that walks you through reading any Four Pillars chart on your own — not a prediction or personalised advice.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How is my chart calculated?</summary>
+        <p>Read on the solar-term calendar. Born within about 10 minutes of a solar-term boundary, your month or year pillar may differ from a printed calendar.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is my birth data stored or sent?</summary>
+        <p>No. It is calculated in your browser's memory only, is never sent to a server and disappears when you refresh.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I get the files after paying?</summary>
+        <p>Pay on Gumroad and download the digital files from your receipt. If a file will not open, reply to your Gumroad receipt and we will help.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can I get a refund?</summary>
+        <p>Downloads are not refundable for a change of mind. If a file is faulty, reply to your Gumroad receipt and we will resend or help.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Is this medical, financial or legal advice?</summary>
+        <p>No. It is for reflection and entertainment only, does not predict events, and is not medical, financial, legal or safety advice.</p>
+      </details>
+    </div>
+  </section>
 
   <footer>
     <span class="legal" data-en="This tool is for entertainment and self-reflection only and does not predict or advise on health, investments, law or accidents.">이 프로그램은 오락 및 자기성찰 참고용이며 건강·투자·법률·사고를 단정하거나 조언하지 않습니다.</span>
