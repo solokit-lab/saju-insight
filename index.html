@@ -426,6 +426,41 @@
 .faq-item > p{margin:0;padding:0 14px 14px;font-size:13.5px;line-height:1.6;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
 html[lang="en"] .lang-ko{display:none !important}
 html[lang="ko"] .lang-en{display:none !important}
+
+/* ===== Solokit Lab saju-insight — 2026-12-29 mobile 390px audit patch (T-1 touch targets · T-2 text sizes) ===== */
+/* T-1. Touch targets: standalone controls to >= 44px (CSS only, no HTML change) */
+.check { min-height: 44px; }
+.lang-btn { min-height: 44px; }
+details.adv summary { min-height: 44px; }
+.kit-banner a.kit-link { min-height: 44px; }
+footer .home-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; }
+footer .foot-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+
+/* T-2. Readability on phones (<= 520px): result-card and purchase-fact text from 10.5-12px up to 12.5-13px */
+@media (max-width: 520px) {
+  .glyph small .g-el { font-size: 12.5px; }
+  .sipsin small { font-size: 12.5px; }
+  .chip small { font-size: 12.5px; }
+  .oh-row .oh-name small { font-size: 12.5px; }
+  .oh-bar-col .oh-nums { font-size: 12.5px; }
+  .oh-badge { font-size: 12.5px; }
+  .animal { font-size: 12.5px; }
+  .hidden-stems { font-size: 12.5px; }
+  .q-sub { font-size: 13px; }
+  .q-badge { font-size: 12.5px; }
+  .pw-kicker { font-size: 12.5px; }
+  .pw-opt-h small { font-size: 12.5px; }
+  .q-cta-micro, .q-locked-note, .pw-note, .pw-micro { font-size: 12.5px; }
+  .pw-note { line-height: 1.6; }
+  .sb-sub { font-size: 12.5px; }
+  .trust-chips li { font-size: 12.5px; }
+  .glossary .gl-note, .sy-note { font-size: 12.5px; }
+  .sy-item .sy-read, .sy-item .sy-key { font-size: 12.5px; }
+  .sy-item .sy-year, .sy-item .sy-sipsin { font-size: 12.5px; }
+  .kit-banner .kit-compare li { font-size: 12.5px; }
+  .kit-banner .kit-tag { font-size: 12.5px; }
+  .kit-banner .kit-note { font-size: 12.5px; }
+}
 </style>
 </head>
 <body>
